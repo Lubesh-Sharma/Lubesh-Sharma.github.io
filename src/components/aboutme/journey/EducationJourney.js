@@ -76,8 +76,19 @@ function EducationJourney() {
             Indian Institute of Technology (IIT) Kharagpur
           </h4>
           <p>
-            Currently pursuing B.Tech. (Hons.) + M.Tech. in Computer Science and Engineering at IIT Kharagpur with a CGPA of 8.98.
+            Currently pursuing B.Tech. (Hons.) + M.Tech. in Computer Science and Engineering at IIT Kharagpur with a CGPA of 8.88.
           </p>
+        </VerticalTimelineElement>
+        <VerticalTimelineElement
+          className="vertical-timeline-element--work"
+          contentStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
+          contentArrowStyle={{ borderRight: "7px solid  rgb(78 22 112)" }}
+          date="May - July 2026"
+          iconStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
+          icon={<SchoolIcon />}
+        >
+          <h4 className="vertical-timeline-element-title">Atlassian · Software Engineer Intern</h4>
+          <p>Software Engineer Intern at Atlassian, Bangalore.</p>
         </VerticalTimelineElement>
         <VerticalTimelineElement
           iconStyle={{ background: "#fbd9ad", color: "rgb(78 22 112)" }}

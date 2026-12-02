@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "https://lubesh-sharma.github.io/static/css/main.2ed54ddb.css",
-    "main.js": "https://lubesh-sharma.github.io/static/js/main.6118f6b0.js",
+    "main.css": "https://lubesh-sharma.github.io/static/css/main.69aeaf0a.css",
+    "main.js": "https://lubesh-sharma.github.io/static/js/main.576402d8.js",
     "static/js/108.1df154f4.chunk.js": "https://lubesh-sharma.github.io/static/js/108.1df154f4.chunk.js",
     "static/js/27.2163fce8.chunk.js": "https://lubesh-sharma.github.io/static/js/27.2163fce8.chunk.js",
     "static/media/Vs.png": "https://lubesh-sharma.github.io/static/media/Vs.19edc3fbac1c451f289d.png",
@@ -19,7 +19,7 @@
     "index.html": "https://lubesh-sharma.github.io/index.html"
   },
   "entrypoints": [
-    "static/css/main.2ed54ddb.css",
-    "static/js/main.6118f6b0.js"
+    "static/css/main.69aeaf0a.css",
+    "static/js/main.576402d8.js"
   ]
 }

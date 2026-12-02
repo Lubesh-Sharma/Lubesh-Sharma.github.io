@@ -10,6 +10,8 @@ import {
   DiHtml5,
   DiPython,
   DiReact,
+  DiPhp,
+  DiJava,
   DiCss3,
   DiJavascript1,
   DiMysql,
@@ -104,9 +106,9 @@ function TechnicalJourney() {
           contentArrowStyle={{ borderRight: "7px solid  rgb(78 22 112)" }}
           date=""
           iconStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
-          icon={<ComputerIcon />}
+          icon={<DiPhp />}
         >
-          <h3 className="vertical-timeline-element-title">SYSTEMS PROGRAMMING</h3>
+          <h3 className="vertical-timeline-element-title">PHP</h3>
         </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
@@ -116,7 +118,7 @@ function TechnicalJourney() {
           iconStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
           icon={<DiMysql />}
         >
-          <h3 className="vertical-timeline-element-title">SQL / POSTGRESQL</h3>
+          <h3 className="vertical-timeline-element-title">PSQL</h3>
         </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"

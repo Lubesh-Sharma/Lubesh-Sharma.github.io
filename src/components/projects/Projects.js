@@ -278,16 +278,7 @@ export default function Projects() {
             </Link>
           </div>
         </Container>
-      <section className="mt-5" style={{ textAlign: "left" }}>
-              <h2 className="purple">Systems Projects</h2>
-              <h3>Reliable Transport Protocol (KTP)</h3>
-              <p>February–March 2025 · Reliable transport over UDP in C using sliding windows, acknowledgements, timeouts, and retransmissions. Pthreads and mutexes coordinate shared structures; shared memory and garbage collection manage socket metadata and abandoned processes.</p>
-              <h3>TinyC Compiler</h3>
-              <p>September–October 2024 · Flex and Bison compiler with quad-based three-address intermediate code, scoped symbol tables, type checking, automatic conversions, and backpatching for control flow.</p>
-              <h3>32-bit RISC Processor Design</h3>
-              <p>October–November 2024 · Verilog processor synthesized on FPGA with a structural datapath and hardwired control. Validated instruction execution with test benches and BRAM-based programs including Booth multiplication and insertion sort.</p>
-            </section>
-            </Container>
+      </Container>
     </div>
   );
 }

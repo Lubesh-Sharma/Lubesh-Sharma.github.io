@@ -81,6 +81,17 @@ function ProjectJourney() {
           </h3>
         </VerticalTimelineElement>
         <VerticalTimelineElement
+          className="vertical-timeline-element--work"
+          contentStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
+          contentArrowStyle={{ borderRight: "7px solid  rgb(78 22 112)" }}
+          date="May - July 2026"
+          iconStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
+          icon={<CodeIcon />}
+        >
+          <h4 className="vertical-timeline-element-title">Atlassian · Software Engineer Intern</h4>
+          <p>Native Bitbucket–Slack integration using React and TypeScript, with custom backend routing and endpoints.</p>
+        </VerticalTimelineElement>
+        <VerticalTimelineElement
           iconStyle={{ background: "#fbd9ad", color: "rgb(78 22 112)" }}
           icon={<StarIcon />}
         />

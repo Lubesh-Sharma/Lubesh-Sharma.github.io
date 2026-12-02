@@ -43,15 +43,9 @@ const About = () => {
               <br />
               <br />
               In my free time, I enjoy learning new technologies and &nbsp;
-              <b className="purple">building reliable backend services, transport protocols, compilers, and processor designs.</b>
+              <b className="purple">building projects in software engineering, systems programming, and full-stack development.</b>
               <br />
               <br />
-              I interned as a <b className="purple">Software Engineer at Atlassian</b> in Bangalore
-              from May to July 2026, working on native Bitbucket–Slack integration.
-              <br /><br />
-              I am pursuing a B.Tech. (Hons.) and M.Tech. in Computer Science and Engineering,
-              graduating in 2027, with a CGPA of 8.88/10.
-              <br /><br />
               Reach me at: <a href="mailto:lubeshkumarsharma@gmail.com" className="purple"><b>lubeshkumarsharma@gmail.com</b></a>
 
             </p>

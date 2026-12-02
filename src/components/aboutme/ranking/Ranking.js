@@ -11,8 +11,7 @@ import atcoder from "../../../images/atcoder.png";
 export default function Ranking() {
   return (
     <div className="mt-4">
-      <h1>Competitive Programming</h1>
-      <p>Codeforces Expert · Peak rating 1772 | LeetCode Knight · Peak rating 1998 (CV snapshot)</p>
+      <h1>See my rank</h1>
       <Container className="mt-5">
         <Row className="g-5">
           <Col md={3}>
@@ -52,12 +51,17 @@ export default function Ranking() {
               rel="noreferrer"
               className="icon-colour home-social-icons"
             >
-              <img
-                src={atcoder}
-                alt="AtCoder"
+              <span
+                role="img"
+                aria-label="AtCoder"
                 style={{
-                  width: "85%",
-                  height: "85%"
+                  display: "inline-block",
+                  width: "1em",
+                  height: "1em",
+                  verticalAlign: "middle",
+                  backgroundColor: "currentColor",
+                  mask: `url(${atcoder}) center / contain no-repeat`,
+                  WebkitMask: `url(${atcoder}) center / contain no-repeat`,
                 }}
               />
             </a>

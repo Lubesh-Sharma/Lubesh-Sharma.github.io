@@ -8,8 +8,6 @@ import { AiFillGithub, AiFillInstagram } from "react-icons/ai";
 import { FaLinkedinIn, FaFacebookF } from "react-icons/fa";
 import Projects from "../../components/projects/Projects";
 
-import Experience from "../../components/aboutme/journey/Experience";
-
 export default function Home() {
   return (
     <section className="home-section">
@@ -97,7 +95,6 @@ export default function Home() {
           </Row>
         </Container>
       </Container>
-      <Experience />
       <AboutmeContainer />
       <Projects />
     </section>
