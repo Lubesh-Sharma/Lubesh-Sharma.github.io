@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "https://lubesh-sharma.github.io/static/css/main.2ed54ddb.css",
-    "main.js": "https://lubesh-sharma.github.io/static/js/main.6118f6b0.js",
+    "main.js": "https://lubesh-sharma.github.io/static/js/main.d3f3011a.js",
     "static/js/108.1df154f4.chunk.js": "https://lubesh-sharma.github.io/static/js/108.1df154f4.chunk.js",
     "static/js/27.2163fce8.chunk.js": "https://lubesh-sharma.github.io/static/js/27.2163fce8.chunk.js",
     "static/media/Vs.png": "https://lubesh-sharma.github.io/static/media/Vs.19edc3fbac1c451f289d.png",
@@ -9,8 +9,8 @@
     "static/media/github.png": "https://lubesh-sharma.github.io/static/media/github.345dc4a21070f9083ca7.png",
     "static/media/ticket.jpg": "https://lubesh-sharma.github.io/static/media/ticket.b3d0b05742977ed0c1ef.jpg",
     "static/media/atcoder.png": "https://lubesh-sharma.github.io/static/media/atcoder.8bf5ab0e33e104a5a8a0.png",
-    "static/media/software_resume.pdf": "https://lubesh-sharma.github.io/static/media/software_resume.4885b00e7843c1850c9d.pdf",
-    "static/media/systems_resume.pdf": "https://lubesh-sharma.github.io/static/media/systems_resume.2d738e46c7a55582a5c2.pdf",
+    "static/media/software_resume.pdf": "https://lubesh-sharma.github.io/static/media/software_resume.b524f21d3fd830498dff.pdf",
+    "static/media/systems_resume.pdf": "https://lubesh-sharma.github.io/static/media/systems_resume.1726680b82e2c1ff484d.pdf",
     "static/media/pre.svg": "https://lubesh-sharma.github.io/static/media/pre.e4c81c26304bc309eb55.svg",
     "static/media/h3.jpg": "https://lubesh-sharma.github.io/static/media/h3.dc52d5d40a40b13154b0.jpg",
     "static/media/gp.jpeg": "https://lubesh-sharma.github.io/static/media/gp.1898411726efd271cbd1.jpeg",
@@ -20,6 +20,6 @@
   },
   "entrypoints": [
     "static/css/main.2ed54ddb.css",
-    "static/js/main.6118f6b0.js"
+    "static/js/main.d3f3011a.js"
   ]
 }
