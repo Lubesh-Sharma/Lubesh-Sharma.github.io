@@ -1,8 +1,8 @@
 ### Hi there 👋 I'm Lubesh Sharma
 
-🎓 I’m a **4th Year CSE Undergraduate** at **IIT Kharagpur**  
-🌱 I’m currently learning and working on projects in **Artificial Intelligence**, **Machine Learning**, **Computer Vision**, **Robotics**, and **Full Stack Web Development**  
-📬 Reach me at: [lubeshkumarsharma@gmail.com](mailto:lubeshkumarsharma@gmail.com)  
+🎓 I’m a **Computer Science dual-degree student (B.Tech. + M.Tech., 2027)** at **IIT Kharagpur**
+🌱 I’m currently learning and working on projects in **Software Engineering**, **Systems Programming**, **Computer Networks**, and **Full Stack Development**
+📬 Reach me at: [lubeshkumarsharma@gmail.com](mailto:lubeshkumarsharma@gmail.com)
 😄 Pronouns: He/Him
 
 ---
@@ -10,18 +10,18 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Branch-CSE-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/IIT-Kharagpur-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tech-WebDev/AI/ML/CV-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tools-React/TensorFlow/Linux-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tech-Software/Systems/Networks-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tools-React/Docker/Linux-green?style=for-the-badge" />
   <img src="https://komarev.com/ghpvc/?username=Lubesh-Sharma&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
 ## 🚀 Skills
-- **Languages:** Python, JavaScript, C++, HTML, CSS
-- **Frameworks & Libraries:** React, Node.js, Express, TensorFlow, PyTorch, OpenCV
+- **Languages:** C/C++, JavaScript, TypeScript, SQL, Bash, Python, Verilog, MIPS
+- **Frameworks & Libraries:** React, Node.js, Express, PostgreSQL, Flex, Bison
 - **Tools & Platforms:** Git, Docker, Linux
-- **Areas of Interest:** Full Stack Development, AI/ML, Computer Vision, Robotics
+- **Areas of Interest:** Software Engineering, Systems Programming, Networks, Compilers, Full Stack Development
 
 ---
 

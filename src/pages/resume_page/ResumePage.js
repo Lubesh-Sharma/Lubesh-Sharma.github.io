@@ -1,4 +1,4 @@
-import { Container, Row, Col } from "react-bootstrap";
+import { Container } from "react-bootstrap";
 import Button from "react-bootstrap/Button";
 import { AiOutlineDownload } from "react-icons/ai";
 import Particle from "../../Particle";
@@ -45,7 +45,6 @@ function Resume() {
               <div className="d-flex">
                 <Button
                   onClick={() => {
-                    console.log("Software button clicked");
                     setActiveResume("software");
                   }}
                   style={{ 
@@ -62,7 +61,6 @@ function Resume() {
                 </Button>
                 <Button
                   onClick={() => {
-                    console.log("Systems button clicked");
                     setActiveResume("systems");
                   }}
                   style={{ 

@@ -11,7 +11,8 @@ import atcoder from "../../../images/atcoder.png";
 export default function Ranking() {
   return (
     <div className="mt-4">
-      <h1>See my rank</h1>
+      <h1>Competitive Programming</h1>
+      <p>Codeforces Expert · Peak rating 1772 | LeetCode Knight · Peak rating 1998 (CV snapshot)</p>
       <Container className="mt-5">
         <Row className="g-5">
           <Col md={3}>

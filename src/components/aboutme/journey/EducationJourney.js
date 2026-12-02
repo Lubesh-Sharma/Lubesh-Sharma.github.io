@@ -29,7 +29,7 @@ function EducationJourney() {
           className="vertical-timeline-element--work"
           contentStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
           contentArrowStyle={{ borderRight: "7px solid  rgb(78 22 112)" }}
-          date="2016 - 2022"
+          date="2019 / 2021"
           iconStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
           icon={<SchoolIcon />}
         >
@@ -40,7 +40,7 @@ function EducationJourney() {
             Petals International School, Jamdoli, Jaipur, Rajasthan, India
           </h4>
           <p>
-            Studied from Class 8 to 12 (CBSE). Secured 94% in Class 10 (Secondary) and 95% in Class 12 (Senior Secondary) board examinations.
+            CBSE Class X (2019): 94.00%. CBSE Class XII (2021): 95.60%.
           </p>
         </VerticalTimelineElement>
         <VerticalTimelineElement
@@ -65,18 +65,18 @@ function EducationJourney() {
           className="vertical-timeline-element--work"
           contentStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
           contentArrowStyle={{ borderRight: "7px solid  rgb(78 22 112)" }}
-          date="2022 - Present"
+          date="2022 - 2027 (expected)"
           iconStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
           icon={<SchoolIcon />}
         >
           <h4 className="vertical-timeline-element-title">
-            B.Tech in Computer Science and Engineering
+            B.Tech. (Hons.) + M.Tech. in Computer Science and Engineering
           </h4>
           <h4 className="vertical-timeline-element-subtitle mt-2">
             Indian Institute of Technology (IIT) Kharagpur
           </h4>
           <p>
-            Currently pursuing B.Tech in Computer Science and Engineering at IIT Kharagpur with a CGPA of 8.98.
+            Currently pursuing B.Tech. (Hons.) + M.Tech. in Computer Science and Engineering at IIT Kharagpur with a CGPA of 8.98.
           </p>
         </VerticalTimelineElement>
         <VerticalTimelineElement

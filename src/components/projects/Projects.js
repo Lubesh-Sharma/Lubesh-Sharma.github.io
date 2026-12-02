@@ -66,7 +66,7 @@ export default function Projects() {
                         fontWeight: 600,
                       }}
                     >
-                      Real-time bus tracking system for campus buses, providing live location updates and route information for users.
+                      Campus bus tracking with targeted Socket.IO updates, Redis, PostgreSQL write-behind batching, and an OSRM-based ETA engine.
                     </p>
                   </h6>
                   <div
@@ -77,7 +77,7 @@ export default function Projects() {
                       fontWeight: 600,
                     }}
                   >
-                    React, Node.js, Express, PSQL, Leaflet
+                    React, Node.js, PostgreSQL, Redis, Socket.IO, Leaflet
                   </div>
                 </div>
               </a>
@@ -190,7 +190,7 @@ export default function Projects() {
                         fontWeight: 600,
                       }}
                     >
-                      A management system for Gram Panchayat to handle records, services, and citizen requests efficiently.
+                      Flask/PostgreSQL e-governance platform with room-targeted WebSocket updates and a queued PDF generation worker.
                     </p>
                   </h6>
                   <div
@@ -201,7 +201,7 @@ export default function Projects() {
                       fontWeight: 600,
                     }}
                   >
-                    Python, PhP, PSQL
+                    Flask, PostgreSQL, Socket.IO, RQ, Playwright
                   </div>
                 </div>
               </a>
@@ -278,7 +278,16 @@ export default function Projects() {
             </Link>
           </div>
         </Container>
-      </Container>
+      <section className="mt-5" style={{ textAlign: "left" }}>
+              <h2 className="purple">Systems Projects</h2>
+              <h3>Reliable Transport Protocol (KTP)</h3>
+              <p>February–March 2025 · Reliable transport over UDP in C using sliding windows, acknowledgements, timeouts, and retransmissions. Pthreads and mutexes coordinate shared structures; shared memory and garbage collection manage socket metadata and abandoned processes.</p>
+              <h3>TinyC Compiler</h3>
+              <p>September–October 2024 · Flex and Bison compiler with quad-based three-address intermediate code, scoped symbol tables, type checking, automatic conversions, and backpatching for control flow.</p>
+              <h3>32-bit RISC Processor Design</h3>
+              <p>October–November 2024 · Verilog processor synthesized on FPGA with a structural datapath and hardwired control. Validated instruction execution with test benches and BRAM-based programs including Booth multiplication and insertion sort.</p>
+            </section>
+            </Container>
     </div>
   );
 }
